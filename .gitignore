@@ -1,0 +1,44 @@
+Secrets.xcconfig
+xcuserdata
+# Xcode
+xcuserdata/
+xcshareddata/
+DerivedData/
+*.xcuserstate
+
+# Ignore workspace user data
+*.xcworkspace/xcuserdata/
+
+# SwiftPM
+.build/
+
+# CocoaPods (если когда-то добавишь)
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Ignore Secrets
+Config/Secrets.xcconfig
+
+# Ignore DS_Store
+.DS_Store
+
+# Simulator logs
+*.log
+
+# Preview files
+*.swiftpm
+
+# Xcode Generated files
+*.hmap
+*.ipa
+
+# Swift Package Manager artifacts
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
